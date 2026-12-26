@@ -10,7 +10,7 @@ By [Abdullah Al Mamun](https://github.com/mamun01eee), Meherpur, Bangladesh. Liv
 
 Star-delta starting for three-phase motors: the motor starts in star to limit starting current, then changes over to delta for full running torque. This repository documents the star-delta starter in full, with the DOL starter as the related direct-on-line reference.
 
-## FIG. 11: Star-Delta Starter
+## Star-Delta Starter
 
 ![Star-Delta Starter diagram](diagrams/fig-11-star-delta-starter.svg)
 
@@ -19,7 +19,7 @@ Start in star to cut starting current, run in delta for full torque. KM1 feeds U
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | KM1 Main | LINE CONTACTOR | Closes first and stays closed; overload in the line, set to motor full-load current. |
 | KM2 Star | START | Bridges U2-V2-W2; each winding sees 1/√3 voltage, starting current about one-third. |
 | KM3 Delta | RUN | Feeds U2/V2/W2 with phase rotation preserved so the motor keeps turning the same way. |
@@ -33,7 +33,7 @@ Start in star to cut starting current, run in delta for full torque. KM1 feeds U
 - **Delta run:** full voltage, full torque. STOP drops KM1 and resets the timer for the next start.
 - **Overload:** in the line here, so set to full-load current; if placed inside the delta loop it would be set to 0.58 × FLC: placement decides the setting.
 
-## FIG. 14: DOL Motor Starter
+## DOL Motor Starter
 
 ![DOL Motor Starter diagram](diagrams/fig-14-dol-motor-starter.svg)
 
@@ -42,7 +42,7 @@ Direct-on-line starting: full voltage to the motor through one contactor, with t
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Supply | 3-PHASE | Power circuit supply through the MCCB. |
 | MCCB | SHORT-CIRCUIT | Protects the starter and cable against short-circuit. |
 | Contactor KM | MAIN + AUX CONTACTS | Main contacts carry motor current; the auxiliary contact seals the coil in. |
